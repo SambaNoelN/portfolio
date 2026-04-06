@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samba-CodeZen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Grain overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav__logo">SNN<span class="accent-dot">.</span></a>
+        <div class="nav__links">
+            <a href="#work" class="nav__link">Work</a>
+            <a href="#about" class="nav__link">About</a>
+            <a href="#skills" class="nav__link">Skills</a>
+            <a href="#contact" class="nav__link">Contact</a>
+        </div>
+        <button class="nav__menu-btn" id="menuBtn" aria-label="Menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#work" class="mobile-menu__link">Work</a>
+        <a href="#about" class="mobile-menu__link">About</a>
+        <a href="#skills" class="mobile-menu__link">Skills</a>
+        <a href="#contact" class="mobile-menu__link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero__bg-text" aria-hidden="true">DEVELOPER</div>
+        <div class="hero__content">
+            <div class="hero__badge" data-animate="fade-up" data-delay="0">
+                <span class="status-dot"></span> Available for projects
+            </div>
+            <h1 class="hero__title" data-animate="fade-up" data-delay="1">
+                I build <em>digital</em><br>
+                experiences that<br>
+                <span class="hero__title--outline">matter</span>
+            </h1>
+            <p class="hero__subtitle" data-animate="fade-up" data-delay="2">
+                Full-Stack Developer & Educator crafting scalable applications,<br class="hide-mobile">
+                educational platforms, and innovative solutions for African markets.
+            </p>
+            <div class="hero__cta" data-animate="fade-up" data-delay="3">
+                <a href="#work" class="btn btn--primary">
+                    View Projects
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#contact" class="btn btn--ghost">Let's Talk</a>
+            </div>
+        </div>
+        <div class="hero__photo" data-animate="fade-up" data-delay="5">
+            <img src="noel.jpeg" alt="Noel profile photo">
+        </div>
+        <div class="hero__scroll-indicator" data-animate="fade-up" data-delay="4">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </header>
+    <!--<img src="hero-bg.jpg" alt="Hero Background" class="hero_image"> -->
+
+    <!-- Marquee -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee__inner">
+                <span>Flutter</span><span class="marquee__sep">✦</span>
+                <span>React</span><span class="marquee__sep">✦</span>
+                <span>Laravel</span><span class="marquee__sep">✦</span>
+                <span>Django</span><span class="marquee__sep">✦</span>
+                <span>Node.js</span><span class="marquee__sep">✦</span>
+                <span>AWS</span><span class="marquee__sep">✦</span>
+                <span>TypeScript</span><span class="marquee__sep">✦</span>
+                <span>Python</span><span class="marquee__sep">✦</span>
+                <span>Flutter</span><span class="marquee__sep">✦</span>
+                <span>React</span><span class="marquee__sep">✦</span>
+                <span>Laravel</span><span class="marquee__sep">✦</span>
+                <span>Django</span><span class="marquee__sep">✦</span>
+                <span>Node.js</span><span class="marquee__sep">✦</span>
+                <span>AWS</span><span class="marquee__sep">✦</span>
+                <span>TypeScript</span><span class="marquee__sep">✦</span>
+                <span>Python</span><span class="marquee__sep">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="work">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label" data-animate="fade-up">Selected Work</span>
+                <h2 class="section__title" data-animate="fade-up" data-delay="1">
+                    Featured<br>Projects<span class="accent-dot">.</span>
+                </h2>
+            </div>
+
+            <div class="projects__grid">
+                <!-- Project 1 -->
+                <article class="project-card project-card--large" data-animate="fade-up" data-delay="1">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, #0a3d2e, #1a6b4a, #0d4a35);">
+                        <div class="project-card__image-content">
+                            <div class="mock-app">
+                                <div class="mock-app__bar">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mock-app__content">
+                                    <div class="mock-app__sidebar">
+                                        <div class="mock-line w60"></div>
+                                        <div class="mock-line w80"></div>
+                                        <div class="mock-line w40"></div>
+                                        <div class="mock-line w70"></div>
+                                    </div>
+                                    <div class="mock-app__main">
+                                        <div class="mock-card"></div>
+                                        <div class="mock-card"></div>
+                                        <div class="mock-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <div class="project-card__tags">
+                            <span>Flutter</span><span>Laravel</span><span>API</span>
+                        </div>
+                        <h3 class="project-card__title">Malegado</h3>
+                        <p class="project-card__desc">A comprehensive language learning and cultural discovery platform featuring structured lessons, community engagement, music-based learning, and deep cultural exploration.</p>
+                        <a href="#" class="project-card__link">
+                            View Case Study
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-animate="fade-up" data-delay="2">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, #4a1942, #8b2f7a, #3d1535);">
+                        <div class="project-card__image-content">
+                            <div class="mock-phone">
+                                <div class="mock-phone__notch"></div>
+                                <div class="mock-phone__content">
+                                    <div class="mock-circle"></div>
+                                    <div class="mock-line w60 centered"></div>
+                                    <div class="mock-progress"></div>
+                                    <div class="mock-line w80 centered"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <div class="project-card__tags">
+                            <span>Flutter</span><span>Dart</span><span>PHP</span>
+                        </div>
+                        <h3 class="project-card__title">Mommity</h3>
+                        <p class="project-card__desc">A pregnancy tracking mobile application with comprehensive health monitoring, milestone tracking, and matching Laravel backend API.</p>
+                        <a href="#" class="project-card__link">
+                            View Case Study
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-animate="fade-up" data-delay="3">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, #1a2a4a, #2a4a7a, #152240);">
+                        <div class="project-card__image-content">
+                            <div class="mock-terminal">
+                                <div class="mock-terminal__bar">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mock-terminal__lines">
+                                    <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">generate</span> --lessons 1-50</div>
+                                    <div class="term-line dim">✓ Blueprint loaded</div>
+                                    <div class="term-line dim">✓ Schema validated</div>
+                                    <div class="term-line accent">✓ 50 lessons generated</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <div class="project-card__tags">
+                            <span>Python</span><span>AI/ML</span><span>JSON</span>
+                        </div>
+                        <h3 class="project-card__title">Lesson Factory</h3>
+                        <p class="project-card__desc">An automated educational content generation system using AI with strict JSON schema compliance for scalable language learning material production.</p>
+                        <a href="#" class="project-card__link">
+                            View Case Study
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card project-card--wide" data-animate="fade-up" data-delay="1">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, #3d2e0a, #6b5a1a, #4a3d0d);">
+                        <div class="project-card__image-content">
+                            <div class="mock-doc">
+                                <div class="mock-doc__lines">
+                                    <div class="mock-line w90"></div>
+                                    <div class="mock-line w70"></div>
+                                    <div class="mock-line w85"></div>
+                                    <div class="mock-line w60"></div>
+                                    <div class="mock-line w75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <div class="project-card__tags">
+                            <span>Research</span><span>Legal</span><span>Academic</span>
+                        </div>
+                        <h3 class="project-card__title">PhD Legal Research</h3>
+                        <p class="project-card__desc">Doctoral-level comparative research on medical malpractice liability across English and Cameroonian legal systems, covering contractual, tort, and criminal liability frameworks.</p>
+                        <a href="#" class="project-card__link">
+                            Read More
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__left" data-animate="fade-up">
+                    <span class="section__label">About Me</span>
+                    <h2 class="section__title">
+                        Developer,<br>educator,<br>
+                        <em>problem solver</em><span class="accent-dot">.</span>
+                    </h2>
+                </div>
+                <div class="about__right" data-animate="fade-up" data-delay="2">
+                    <p class="about__text">
+                        I'm a full-stack developer and educator with deep expertise spanning mobile and web development, cloud architecture, and educational technology. My work focuses on building impactful solutions for African markets — from language learning platforms to health-tech applications.
+                    </p>
+                    <p class="about__text">
+                        With experience across Flutter, React, Laravel, Django, and AWS, I bring ideas from concept to production-ready systems that prioritize scalability, security, and exceptional user experience. For this portfolio, I recommend a Node.js + Express backend because it is lightweight, easy to deploy, and ideal for handling contact forms and REST APIs.
+                    </p>
+                    <p class="about__text">
+                        I'm also engaged in academic research, contributing to legal scholarship on Cameroonian and English law.
+                    </p>
+                    <div class="about__stats">
+                        <div class="stat">
+                            <span class="stat__number" data-count="15">0</span><span class="stat__plus">+</span>
+                            <span class="stat__label">Projects Delivered</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" data-count="8">0</span><span class="stat__plus">+</span>
+                            <span class="stat__label">Technologies</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" data-count="5">0</span><span class="stat__plus">+</span>
+                            <span class="stat__label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section__header section__header--centered">
+                <span class="section__label" data-animate="fade-up">Expertise</span>
+                <h2 class="section__title" data-animate="fade-up" data-delay="1">
+                    Tech Stack<span class="accent-dot">.</span>
+                </h2>
+            </div>
+
+            <div class="skills__grid">
+                <div class="skill-card" data-animate="fade-up" data-delay="1">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Frontend</h3>
+                    <p>React, Vue.js, TypeScript, Tailwind CSS, HTML5, CSS3, JavaScript ES6+</p>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="2">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                    </div>
+                    <h3>Backend</h3>
+                    <p>Laravel, Django, Node.js, PHP, Python, REST APIs, GraphQL</p>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="3">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Mobile</h3>
+                    <p>Flutter, Dart, React Native, Cross-platform development, App Store deployment</p>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="4">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>
+                    </div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>AWS, Docker, CI/CD, Git, Linux, Nginx, Database management</p>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="5">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                    </div>
+                    <h3>AI & Automation</h3>
+                    <p>AI-powered content generation, JSON schema systems, batch processing pipelines</p>
+                </div>
+                <div class="skill-card" data-animate="fade-up" data-delay="6">
+                    <div class="skill-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20l9-5-9-5-9 5 9 5z"/><path d="M12 12l9-5-9-5-9 5 9 5z"/></svg>
+                    </div>
+                    <h3>EdTech</h3>
+                    <p>LMS development, curriculum design, adaptive learning systems, educational API integration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__left" data-animate="fade-up">
+                    <span class="section__label">Get in Touch</span>
+                    <h2 class="section__title">
+                        Let's build<br>something<br>
+                        <em>great</em><span class="accent-dot">.</span>
+                    </h2>
+                    <p class="contact__text">Have a project in mind or want to collaborate? I'm always open to discussing new opportunities and ideas.</p>
+                    <div class="contact__links">
+                        <a href="mailto:sambanoelnformi@gmail.com" class="contact__link-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            Email
+                        </a>
+                        <a href="https://github.com/SambaNoelN" class="contact__link-item" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/corealpha" class="contact__link-item" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="contact__right" data-animate="fade-up" data-delay="2">
+                    <form class="contact__form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">
+                            Send Message
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span class="footer__logo">Samba<span class="accent-dot">.</span></span>
+            <p class="footer__copy">&copy; 2026 Samba Noel. copyright.</p>
+            <div class="footer__links">
+                <a href="https://github.com/SambaNoelN" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="mailto:sambanoelnformi@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
